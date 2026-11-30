@@ -1,0 +1,195 @@
+pointKey,label,country,lat,lon,method
+UGS-00471,Speicher Etzel Crystal GASPOOL,,53.4493487,7.909633,geocoded
+LNG-00066,"Wilhelmshaven, LNG-Terminal 1 (DE)",,53.5683016,8.081021,geocoded
+ITP-00427,Nea Mesimvria,CH,46.82,8.23,centroid
+ITP-00140,Oberkappel,AT,48.5528498,13.7704852,geocoded
+ITP-00115,Blaregnies L (BE) / Taisnières B (FR),BE,50.3634834,3.9117649,geocoded
+ITP-00526,VIRTUALYS,BE,50.64,4.67,centroid
+UGS-00002,Loenhout Storage,BE,51.3985762,4.6432154,geocoded
+ITP-00036,Kyustendil (BG) / Zidilovo (MK),BG,42.3349427,22.8884116,geocoded
+ITP-00529,Kireevo (BG) / Zaychar (RS),BG,43.792734,22.3941071,geocoded
+ITP-00039,Oltingue (FR) / Rodersdorf (CH),CH,46.82,8.23,centroid
+ITP-00051,Lanžhot,CZ,48.7245476,16.9667035,geocoded
+ITP-00139,Waidhaus,CZ,49.6467389,12.5316229,geocoded
+ITP-00535,Deutschneudorf EUGAL Brandov,CZ,49.82,15.47,centroid
+ITP-00537,VIP Brandov,CZ,50.632002,13.3907151,geocoded
+ITP-00019,Überackern ABG (AT) / Überackern (DE),AT,47.59,14.14,centroid
+ITP-00549,Strandzha 2 (BG) / Malkoclar (TR),BG,43.5413152,24.5826321,geocoded
+UGS-00004,VGS Gas Storage CZ,CZ,49.82,15.47,centroid
+ITP-00555,VIP BENE,BE,50.4345823,4.0252609,geocoded
+ITP-00614,VIP THE-ZTP,BE,50.64,4.67,centroid
+ITP-10010,VIP TTF-THE-L,DE,49.4476376,11.0697308,geocoded
+ITP-00040,Tarvisio (IT) / Arnoldstein (AT),AT,47.59,14.14,centroid
+ITP-00544,VIP Germany-CH,CH,46.6248028,6.8653165,geocoded
+FNC-00029,Aggregate NAP (industrial consumers) (ONTRAS),DE,51.11,10.38,centroid
+ITP-00540,VIP France - Germany,DE,51.11,10.38,centroid
+ITP-00228,RC Basel,DE,48.317218,7.9350666,geocoded
+ITP-00450,Komotini-DESFA/ICGB (GR/BG),BG,42.73,25.49,centroid
+ITP-00190,Kienbaum,DE,52.4554736,13.9571532,geocoded
+ITP-00061,Zeebrugge IZT,BE,50.64,4.67,centroid
+LNG-00017,Zeebrugge LNG,BE,51.3482951,3.2137822,geocoded
+ITP-00058,Negru Voda I (RO) / Kardam (BG),BG,42.73,25.49,centroid
+ITP-00128,Kulata (BG) / Sidirokastron (GR),BG,41.3884801,23.3655799,geocoded
+LNG-00079,Baltic Energy Gate,DE,51.11,10.38,centroid
+ITP-00158,Cieszyn (PL) / Český Těšín (CZ),CZ,49.7464018,18.6260976,geocoded
+ITP-00096,Mallnow,DE,52.4571526,14.4901521,geocoded
+ITP-00194,Wardenburg RG,DE,51.11,10.38,centroid
+ITP-10011,VIP DK-THE,DE,51.4033287,8.2067549,geocoded
+UGS-00341,Etzel (DE) ESE (EGS) / UGS Etzel ESE (GUD),DE,53.451949,7.9125012,geocoded
+UGS-00257,Zone UGS EWE L-Gas,DE,51.11,10.38,centroid
+ITP-00294,Wallbach,DE,50.6288662,10.3960519,geocoded
+UGS-00353,"Etzel (DE) EGL / Friedeburg-Etzel, Schienenstrang, EGL",DE,53.4506255,7.9027835,geocoded
+UGS-00369,Epe (DE) (Nuon) / UGS Gronau-Epe L2,DE,52.1799123,7.0395017,geocoded
+UGS-00294,Inzenham UGS,DE,51.11,10.38,centroid
+VTP-00039,PEG,FR,46.6,2.21,centroid
+UGS-00029,Incukalns (LV),LV,57.0993895,24.6866055,geocoded
+UGS-00284,Nord-Ouest / SEDIANE,FR,46.6,2.21,centroid
+ITP-10012,VIP TTF-THE-H,DE,50.589395,6.2612001,geocoded
+LNG-00060,BRUNSBUETTEL HAFEN (FSRU) (DE),DE,53.8954974,9.1247301,geocoded
+ITP-00551,VIP TTF-NCG H,DE,50.589395,6.2612001,geocoded
+LNG-00083,"Wilhelmshaven, LNG-Zone",DE,51.11,10.38,centroid
+UGS-00355,UGS Bierwang,DE,51.11,10.38,centroid
+LNG-00082,RAVENNA TERMINAL,IT,44.3640607,12.0590095,geocoded
+ITP-00552,VIP TTF-NCG L,DE,49.4476376,11.0697308,geocoded
+ITP-00497,GCP GAZ-SYSTEM/ONTRAS,DE,51.11,10.38,centroid
+ITP-00513,Vitzeroda MÜP,DE,51.11,10.38,centroid
+ITP-00491,Greifswald / GUD,DE,54.095791,13.3815238,geocoded
+UGS-00472,Speicher Etzel EGL GASPOOL,DE,53.4506255,7.9027835,geocoded
+UGS-00480,UGS Lesum H,DE,51.11,10.38,centroid
+ITP-00070,Kiefersfelden,DE,47.6138408,12.188782,geocoded
+ITP-00187,Värska,EE,57.9583969,27.6332601,geocoded
+LNG-00023,Sagunto,ES,39.6792916,-0.2786451,geocoded
+ITP-00024,Imatra,FI,61.1959258,28.7766593,geocoded
+LNG-00024,Montoir de Bretagne,FR,47.3285909,-2.1543171,geocoded
+DIS-00020,Aliveri (PPC),GR,38.4091144,24.0380382,geocoded
+LNG-00029,Fos (Tonkin/Cavaou),FR,43.4695158,4.8604453,geocoded
+ITP-00542,VIP Belgium - NCG,BE,50.6402809,4.6667145,geocoded
+ITP-00076,Bunde (DE) / Oude Statenzijl (H) (NL) (GASCADE),DE,53.184017,7.2695448,geocoded
+ITP-00195,Steinitz,DE,52.8253324,11.1146253,geocoded
+ITP-00150,Olbernhau (DE) / Hora Svaté Kateřiny (CZ),CZ,49.82,15.47,centroid
+UGS-00379,Etzel (DE) (EKB) / UGS Etzel (GUD),DE,53.4590394,7.883864,geocoded
+UGS-00393,UGS Uelsen,DE,52.5046401,6.8270844,geocoded
+UGS-00533,Jemgum (DE) (GTG),DE,53.2667955,7.3834995,geocoded
+ITP-00536,VIP L GASPOOL-NCG,DE,49.4476376,11.0697308,geocoded
+ITP-00072,Remich,DE,49.5385679,6.375923,geocoded
+ITP-00078,Winterswijk,DE,51.11,10.38,centroid
+ITP-00103,Bunde (DE) / Oude Statenzijl (H) (NL) I (OGE),DE,53.184017,7.2695448,geocoded
+ITP-00525,Dornum GASPOOL,DE,53.6469432,7.4279087,geocoded
+ITP-00539,VIP Oberkappel,DE,47.9613292,9.1891665,geocoded
+UGS-00361,Epe (DE) (Uniper) L-Gas / UGS Epe L (OGE),DE,52.1619626,7.0039491,geocoded
+UGS-00546,Speicher Gronau-Epe H4,DE,52.1799123,7.0395017,geocoded
+LNG-00075,Baltic Energy Gate (Port) (DE),DE,51.11,10.38,centroid
+ITP-00454,Greifswald / LBTG,DE,54.095791,13.3815238,geocoded
+ITP-00630,North Sea Entry,DK,56.0,9.5,centroid
+ITP-00493,Luhamaa,EE,57.6905536,26.9059636,geocoded
+ITP-00550,BALTICCONNECTOR,EE,58.59,25.01,centroid
+ITP-00033,Biriatou (FR) / Irun (ES),ES,40.24,-3.65,centroid
+ITP-00286,VIP IBERICO,ES,39.229419,-6.1501911,geocoded
+ITP-00304,VIP PIRINEOS,ES,42.6687275,0.4202897,geocoded
+LNG-00018,Huelva,ES,37.2575874,-6.9484945,geocoded
+UGS-00017,Lussagnet,FR,43.7752548,-0.2341865,geocoded
+UGS-00285,Nord-B / SEDIANE B,FR,50.1768028,3.2413982,geocoded
+FNC-00038,Megalopoli (PPC),GR,37.4012364,22.1356726,geocoded
+ITP-00032,Csanadpalota,HU,46.2440484,20.723398,geocoded
+ITP-10006,VIP Bereg (HU) / VIP Bereg (UA),HU,48.0297821,22.0040108,geocoded
+ITP-00074,Gela,IT,37.0664363,14.2502445,geocoded
+ITP-00085,Kotlovka,LT,55.17,23.88,centroid
+ITP-00556,Santaka,LT,55.1139638,25.9487475,geocoded
+UGS-00479,Zone UGS EWE H-Gas,DE,51.11,10.38,centroid
+UGS-00351,"Etzel (DE) (Crystal) / Friedeburg-Etzel, Bitzenlander Weg 4",DE,53.4590394,7.883864,geocoded
+ITP-00227,RC Lindau,DE,47.5728668,9.6961919,geocoded
+ITP-10009,Faxe,DK,55.2521203,12.1142399,geocoded
+ITP-00027,Balassagyarmat (HU) / Velké Zlievce (SK),HU,48.0768832,19.2926037,geocoded
+UGS-00538,Lab storage,SK,48.3614947,16.9722516,geocoded
+ITP-00005,Bacton (IUK),GB,52.8412753,1.4458815,geocoded
+ITP-00538,VIP Waidhaus,CZ,49.6467389,12.5316229,geocoded
+ITP-00297,Greifswald / Fluxys Deutschland,DE,54.095791,13.3815238,geocoded
+LNG-00072,Inkoo LNG (FI),FI,62.2,25.75,centroid
+LNG-00014,Agia Triada,GR,37.6382938,22.8068859,geocoded
+LNG-00042,AMFITRITI,GR,39.3655771,26.1759609,geocoded
+ITP-00259,Zevenaar,DE,50.4831147,8.2790213,geocoded
+ITP-00135,Ellund,DE,54.794602,9.3107737,geocoded
+UGS-00371,UGS Hähnlein,,49.7424844,8.6015678,geocoded
+UGS-00416,Haiming 2 7F,DE,51.11,10.38,centroid
+ITP-00501,Lubmin II,DE,54.1322013,13.6137922,geocoded
+ITP-00251,Greifswald / OPAL,DE,54.095791,13.3815238,geocoded
+ITP-00247,Greifswald / NEL,DE,54.095791,13.3815238,geocoded
+ITP-00045,Dunkerque,FR,51.0347708,2.3772525,geocoded
+LNG-00071,Le Havre (FR),FR,49.4938975,0.1079732,geocoded
+UGS-00286,Nord-Est / SERENE Nord,FR,47.6623646,-2.7128366,geocoded
+UGS-00288,Sud-Est / SALINE,FR,47.6375583,-2.7513135,geocoded
+DIS-00040,Lavrio(PPC),GR,37.7142551,24.0548015,geocoded
+ITP-00055,Kiskundorozsma (HU>RS),HU,46.271631,20.0907976,geocoded
+LNG-00069,PIOMBINO TERMINAL,IT,42.9231662,10.5268192,geocoded
+ITP-00054,Kiemenai,LT,56.2523494,24.2970333,geocoded
+ITP-00541,Atlantique,FR,47.3481615,-1.8727461,geocoded
+ITP-10013,Kiskundorozsma-2 (HU) / Horgos (RS),HU,46.2744169,20.0657989,geocoded
+ITP-00050,Sakiai,LT,54.9559617,23.0395432,geocoded
+ITP-00093,Mazara del Vallo,IT,37.6537292,12.5886912,geocoded
+ITP-00169,Bocholtz,DE,50.8170419,6.0227705,geocoded
+ITP-00184,Sudzha (RU) / Ukraine (UA),UA,48.8,31.17,centroid
+UGS-00357,UGS Breitbrunn,DE,51.11,10.38,centroid
+UGS-00476,Speicher Haiming 3-Haidach,DE,51.11,10.38,centroid
+UGS-00347,"Etzel (DE) (EKB) / Friedeburg-Etzel, Bitzenlander Weg 2",DE,53.4590394,7.883864,geocoded
+ITP-00049,Gorizia (IT) /Šempeter (SI),IT,45.9441278,13.6252288,geocoded
+ITP-00117,Uzhhorod (UA) - Velké Kapušany (SK),SK,48.67,19.7,centroid
+ITP-00168,Baumgarten,AT,47.7366018,16.5047245,geocoded
+ITP-00090,Moffat,GB,55.3332407,-3.444357,geocoded
+ITP-10008,GCP GAZ-SYSTEM/UA TSO,PL,51.95,19.15,centroid
+ITP-00120,Greifswald,DE,54.095791,13.3815238,geocoded
+ITP-00208,Dornum (EPT1 & EPT2),DE,53.6469432,7.4279087,geocoded
+ITP-00209,Emden (EPT1),DE,53.3670541,7.2058304,geocoded
+UGS-00161,UGS Krummhörn,,53.4445646,7.0820332,geocoded
+UGS-00363,UGS Eschenfelden,,49.5798484,11.6161978,geocoded
+UGS-00375,UGS Stockstadt,,49.7424844,8.6015678,geocoded
+UGS-00349,"Etzel (DE) ESE / Friedeburg-Etzel, Bitzenlander Weg 3, UGS",DE,53.451949,7.9125012,geocoded
+ITP-00517,Achim II,DE,53.0278935,9.0186567,geocoded
+UGS-00367,Epe (DE) (innogy) L-Gas / UGS Gronau-Epe L1,DE,52.1619626,7.0039491,geocoded
+ITP-00011,Dravaszerdahely,HR,45.1,15.8,centroid
+ITP-00106,Zeebrugge ZPT,BE,50.64,4.67,centroid
+ITP-00041,Strandzha (BG) / Malkoclar (TR),BG,42.0453538,27.5569487,geocoded
+ITP-00105,Emden (EPT1) (Thyssengas),DE,53.3670541,7.2058304,geocoded
+ITP-00519,Dunkerque DKB (BE),BE,50.64,4.67,centroid
+ITP-00134,Kalotina (BG)/ Dimitrovgrad (RS),BG,42.99639,22.86854,geocoded
+ITP-00665,Greifswald PiP,DE,51.11,10.38,centroid
+ITP-00188,Dornum / NETRA (GUD),DE,53.6469432,7.4279087,geocoded
+ITP-00082,Tarifa,ES,36.0129082,-5.6050213,geocoded
+ITP-00229,RC Thayngen-Fallentor,DE,51.11,10.38,centroid
+ITP-00250,Greifswald / GOAL,DE,54.095791,13.3815238,geocoded
+LNG-00012,Barcelona,ES,41.3825802,2.177073,geocoded
+LNG-00013,Bilbao,ES,43.2630018,-2.9350039,geocoded
+LNG-00022,Cartagena,ES,37.6155018,-0.987511,geocoded
+LNG-00011,Hamina LNG,FI,60.5181879,27.1620021,geocoded
+LNG-00003,Dunkerque GNL,FR,46.6,2.21,centroid
+LNG-00016,Musel,ES,43.5542354,-5.6890786,geocoded
+ITP-00075,Emden (NPT) (Thyssengas),DE,53.3670541,7.2058304,geocoded
+ITP-00086,Emden (NPT) (GUD),DE,53.3670541,7.2058304,geocoded
+ITP-00222,South North CSEP,GB,54.0,-2.5,centroid
+ITP-00084,Mediesu Aurit (RO) - Tekovo (UA),RO,45.8,24.97,centroid
+ITP-00081,Emden (EPT1) (GUD),DE,53.3670541,7.2058304,geocoded
+ITP-00080,Emden (EPT1) (OGE),DE,53.3670541,7.2058304,geocoded
+ITP-00126,Dornum / NETRA (OGE),DE,53.6469432,7.4279087,geocoded
+LNG-00004,OLT LNG / Livorno,IT,42.5,12.5,centroid
+LNG-00015,Cavarzere (Porto Levante / Adriatic LNG),IT,42.5,12.5,centroid
+ITP-00281,Jura,FR,46.7833625,5.7832857,geocoded
+ITP-00161,Emden (NPT) (GTS),NL,53.3292795,7.1024378,geocoded
+LNG-00027,Gate Terminal (I),NL,52.13,5.29,centroid
+ITP-00299,Isaccea (RO) - Orlovka (UA) II,RO,45.8,24.97,centroid
+ITP-00300,Isaccea (RO) - Orlovka (UA) III,RO,45.8,24.97,centroid
+LNG-00030,Klaipeda (LNG),LT,55.7127529,21.1350469,geocoded
+ITP-00048,Almería,ES,36.8685739,-2.3120282,geocoded
+ITP-00046,Kipi (TR) / Kipi (GR),GR,40.9535104,26.306757,geocoded
+ITP-00438,VIP Mediesu Aurit - Isaccea (RO-UA),RO,45.8,24.97,centroid
+ITP-00207,Bacton (BBL),GB,52.8412753,1.4458815,geocoded
+LNG-00032,Croatia LNG,HR,45.1,15.8,centroid
+ITP-00495,Moffat (IE),IE,53.2,-7.7,centroid
+ITP-00136,Griespass (CH) / Passo Gries (IT),CH,46.4537719,8.3739756,geocoded
+ITP-00160,Emden (EPT1) (GTS),NL,53.3292795,7.1024378,geocoded
+ITP-00154,Ungheni,RO,46.4834798,24.4574193,geocoded
+LNG-00021,Mugardos,ES,43.4492855,-8.2336922,geocoded
+ITP-00095,Beregdaróc 1400 (HU) - Beregovo (UA) (UA>HU),HU,47.16,19.5,centroid
+LNG-00019,PANIGAGLIA TERMINAL,IT,44.0740498,9.8313699,geocoded
+LNG-00006,Swinoujscie,PL,53.8270329,14.3356892,geocoded
+LNG-00026,Sines,PT,37.956549,-8.8689639,geocoded
+ITP-00087,Isaccea (RO) - Orlovka (UA) I,RO,45.8,24.97,centroid
+ITP-00421,Budince,SK,48.5454814,22.1211139,geocoded
