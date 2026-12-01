@@ -193,3 +193,586 @@ LNG-00006,Swinoujscie,PL,53.8270329,14.3356892,geocoded
 LNG-00026,Sines,PT,37.956549,-8.8689639,geocoded
 ITP-00087,Isaccea (RO) - Orlovka (UA) I,RO,45.8,24.97,centroid
 ITP-00421,Budince,SK,48.5454814,22.1211139,geocoded
+ITP-00008,Melendugno - IT / TAP,CH,46.82,8.23,centroid
+ITP-00274,Kipoi,CH,46.82,8.23,centroid
+ITP-00275,Komotini - TAP / IGB,BG,42.73,25.49,centroid
+VTP-00044,TAP Virtual Trading Point,CH,46.82,8.23,centroid
+ITP-00007,Überackern SUDAL (AT) / Überackern 2 (DE),AT,47.59,14.14,centroid
+ITP-00062,Baumgarten (Gas Connect Austria),AT,47.7366018,16.5047245,geocoded
+ITP-00255,Petrzalka,AT,47.59,14.14,centroid
+ITP-00037,Baumgarten (TAG),AT,47.7366018,16.5047245,geocoded
+FNC-00033,Final consumers (BE) (Fluxys) Industrial clients H-zone,BE,50.64,4.67,centroid
+FNC-00034,Final consumers (BE) (Fluxys) Industrial clients L-zone,BE,50.64,4.67,centroid
+FNC-00035,Final consumers (BE) (Fluxys) Power Plants H-zone,BE,50.64,4.67,centroid
+ITP-00088,Zandvliet H-gas,BE,50.64,4.67,centroid
+ITP-00110,Zelzate (Zebra Pijpleiding),BE,51.2000036,3.8105002,geocoded
+ITP-00290,BE Quality Conversion Point L-Zone,BE,50.64,4.67,centroid
+ITP-00648,VIP BENE-L,BE,50.411,4.2059458,geocoded
+VTP-00029,Zeebrugge Beach,BE,50.64,4.67,centroid
+FNC-00017,Aggregated exits GTNTT (BG),BG,42.73,25.49,centroid
+ITP-00059,"Negru Voda II, III (RO) / Kardam (BG)",BG,42.73,25.49,centroid
+DIS-00208,Aggregated Distribution (CZ),CZ,49.82,15.47,centroid
+UGS-00003,VGS MND Energy Storage,CZ,49.82,15.47,centroid
+UGS-00537,VGS SPP Storage,CZ,49.82,15.47,centroid
+UGS-00303,Xanten 2 (UGS-A),DE,51.6797784,6.4069069,geocoded
+UGS-00306,Kalle / Emlichheim Kalle 1 (UGS-E),DE,52.5799063,6.917769,geocoded
+DIS-00192,Distribution (BE) L-zone,BE,50.4859523,4.8049738,geocoded
+UGS-00019,GMS Chiren,BG,42.73,25.49,centroid
+UGS-00446,VGS MND Gas Storage,CZ,49.82,15.47,centroid
+UGS-00398,Nüttermoor H-3 (DE) (EWE) H / Nüttermoor H (GASCADE),DE,53.2625382,7.4360347,geocoded
+UGS-00292,Epe (DE) (Trianel) / Epe (UGS-E) III (Thyssengas),DE,52.1799123,7.0395017,geocoded
+UGS-00449,Epe/Xanten I (UGS-E),DE,52.1799123,7.0395017,geocoded
+UGS-00450,Epe/Xanten II (UGS-A),DE,52.1799123,7.0395017,geocoded
+PRD-00203,Aggregate Production L-Gas (Thyssengas),DE,51.11,10.38,centroid
+UGS-00447,Etzel (DE) (Crystal) / GUD (GASPOOL),DE,53.4590394,7.883864,geocoded
+PRD-00221,Voigtei (DE),DE,52.6081821,8.9226462,geocoded
+ITP-00258,'s Gravenvoeren Dilsen (BE) // 's Gravenvoeren/Obbicht (NL),BE,50.64,4.67,centroid
+VTP-00046,IGB Virtual Trading Point/VTP (BG),BG,42.73,25.49,centroid
+ITP-00147,Blaregnies (H) (BE) / Taisnières (H) (FR) (Troll),BE,50.357777,3.8980429,geocoded
+ITP-00123,Brandov STEGAL (CZ) / Stegal (DE),CZ,49.82,15.47,centroid
+ITP-00025,Bocholtz-Vetschau,DE,50.8170419,6.0227705,geocoded
+UGS-00302,Xanten 1 (UGS-E),DE,51.6012353,6.915392,geocoded
+VTP-00003,OTE,CZ,49.82,15.47,centroid
+UGS-00298,Nüttermoor (DE) (EWE) H / Leer Mooräcker 2 (700096 Nüttermoor H UGS-A),DE,53.2626188,7.4177345,geocoded
+UGS-00532,Nüttermoor (DE) H (GTG),DE,53.2626188,7.4177345,geocoded
+DIS-00049,Thessaloniki,GR,40.6403167,22.9352716,geocoded
+UGS-00271,Epe (DE) (Eneco) / Enschede (NL),NL,52.3270371,5.9631945,geocoded
+PRD-00223,Frenswegen (DE),DE,52.4547637,7.0377193,geocoded
+ITP-00038,Hilvarenbeek,BE,50.64,4.67,centroid
+FNC-00207,Aggregated exits Bulgaria,BG,42.73,25.49,centroid
+PRD-00240,Aggregated Production DE (GASCADE),DE,51.11,10.38,centroid
+FNC-00031,Aggregate Consumers L-Gas (Thyssengas),DE,51.11,10.38,centroid
+ITP-00113,GDLux (BE) / Bras Petange (LU),BE,50.64,4.67,centroid
+ITP-00131,Griespass (CH) / Passo Gries (IT) (Swissgas),CH,46.4537719,8.3739756,geocoded
+ITP-00026,Zevenaar (Thyssengas),DE,50.4831147,8.2790213,geocoded
+UGS-00297,Nüttermoor (DE) (EWE) H / Leer Mooräcker 1 (700096 Nüttermoor H UGS-E),DE,53.2626188,7.4177345,geocoded
+DIS-00191,Distribution (BE) H-zone,BE,50.4849253,3.9005573,geocoded
+ITP-00114,Blaregnies (BE) / Taisnières (H) (FR) (Segeo),BE,50.357777,3.8980429,geocoded
+ITP-00289,BE Quality Conversion Point H-Zone,BE,50.64,4.67,centroid
+FNC-00216,Aggregated exit to Switzerland,CH,46.82,8.23,centroid
+FNC-00030,Aggregate Consumers H-Gas (Thyssengas),DE,51.11,10.38,centroid
+UGS-00311,UGS Kirchheilingen,DE,51.1829165,10.7088065,geocoded
+ITP-00043,Mosonmagyarovar,AT,47.59,14.14,centroid
+ITP-00101,Zelzate,BE,51.2000036,3.8105002,geocoded
+ITP-00276,Stara Zagora,BG,42.4248111,25.6257479,geocoded
+ITP-00015,Hora Svaté Kateřiny (CZ) / Deutschneudorf (Sayda) (DE),CZ,50.6062324,13.4369475,geocoded
+ITP-00196,Broichweiden Süd,DE,51.11,10.38,centroid
+ITP-00268,Gernsheim,DE,49.7466,8.5112,geocoded
+ITP-00499,Zone GASCADE / OGE,DE,51.3184915,9.4770255,geocoded
+UGS-00087,Rehden,DE,52.6094678,8.4806645,geocoded
+UGS-00397,Jemgum (DE) (EWE) / Jemgum III (GASCADE),DE,53.2667955,7.3834995,geocoded
+UGS-00442,Bobbau,DE,51.6926621,12.2575541,geocoded
+ITP-00034,Eynatten (BE) // Lichtenbusch / Raeren (DE) (Thyssengas),DE,51.2211862,6.7729842,geocoded
+UGS-00296,Epe (DE) (Uniper) H-Gas / Gronau Epe 13 (UGS-E),DE,52.1619626,7.0039491,geocoded
+UGS-00312,UGS Kraak,DE,53.4504152,11.3841185,geocoded
+ITP-00162,Baumgarten (WAG),AT,47.7366018,16.5047245,geocoded
+UGS-00535,Speicherzone Nord (Rehden),DE,51.11,10.38,centroid
+UGS-00290,Epe (DE) (innogy) H-Gas / Epe (UGS-A) II (Thyssengas),DE,52.1619626,7.0039491,geocoded
+UGS-00307,Kalle / Emlichheim Kalle 2 (UGS-A),DE,52.5799063,6.917769,geocoded
+UGS-00310,UGS Buchholz,DE,53.2759502,12.6459399,geocoded
+UGS-00313,UGS Stassfurt,DE,51.8514515,11.5929455,geocoded
+UGS-00441,VGS Storage Hub,DE,51.11,10.38,centroid
+ITP-00083,Medelsheim (DE) / Obergailbach (FR) (GRTgaz D),DE,49.1444166,7.2672779,geocoded
+DIS-00060,Final Consumers (DE) (GUD) H-Gas-Summe Letztverbraucher,DE,51.11,10.38,centroid
+DIS-00061,Final Consumers (DE) (GUD) L-Gas-Summe Letztverbraucher,DE,51.11,10.38,centroid
+UGS-00387,UGS Lesum,DE,53.1621974,8.6834514,geocoded
+ITP-00057,Eynatten (BE) // Lichtenbusch / Raeren (DE) (Fluxys TENP),DE,51.2211862,6.7729842,geocoded
+FNC-00199,Nowega Aggregation Customer,DE,51.11,10.38,centroid
+ITP-00498,Steinbrink (DE),DE,52.4787516,8.7386695,geocoded
+PRD-00226,Gr. Giesen HHW (DE),DE,51.11,10.38,centroid
+ITP-00066,Bocholtz (OGE),DE,50.8170419,6.0227705,geocoded
+UGS-00359,Epe (DE) (Uniper) H-Gas / UGS Epe H (OGE),DE,52.1619626,7.0039491,geocoded
+DIS-00021,Aloyminion,GR,39.5,22.3,centroid
+FNC-00200,Aggregated Final Consumers (HU),HU,47.16,19.5,centroid
+DIS-00026,ELPE,GR,40.682837,22.8865098,geocoded
+UGS-00272,Vlieghuis (NL) / Kalle (DE) (RWE),NL,52.6588371,6.8377757,geocoded
+DIS-00063,Aberdeen,GB,57.1482429,-2.0928095,geocoded
+DIS-00149,Rawcliffe,GB,53.9846611,-1.1140941,geocoded
+FNC-00215,Aggregated Final Consumers (CZ),CZ,49.82,15.47,centroid
+ITP-00159,Eynatten 2 (BE) // Lichtenbusch / Raeren (DE),BE,50.6922799,6.0829414,geocoded
+ITP-00153,Ruse (BG) / Giurgiu (RO),BG,43.8480413,25.9542057,geocoded
+UGS-00291,Epe (DE) (innogy) H-Gas / Epe (UGS-E) I (Thyssengas),DE,52.1619626,7.0039491,geocoded
+PRD-00198,Aggregate Production (ONTRAS) (DE),DE,49.363945,7.7840427,geocoded
+UGS-00080,UGS Allmenhausen,DE,51.2377088,10.7338001,geocoded
+UGS-00102,UGS Peckensen,DE,52.7534682,10.9592563,geocoded
+UGS-00498,TEP Storage Hub,DE,51.11,10.38,centroid
+ITP-00553,VIP TTF-GASPOOL L,DE,49.4476376,11.0697308,geocoded
+PRD-00167,Production (DE) (GUD) H-Gas-Summe Produktion,DE,51.11,10.38,centroid
+UGS-00391,Nüttermoor (DE) (EWE) L / UGS Nüttermoor l (Mooräcker),DE,53.2562758,7.4512038,geocoded
+ITP-00507,Bunde (DE) / Oude Statenzijl (H) (NL) (GTG Nord),DE,53.184017,7.2695448,geocoded
+ITP-00256,Ahlten,DE,52.3650694,9.9119656,geocoded
+PRD-00228,Rehden Production (DE),DE,51.11,10.38,centroid
+UGS-00531,Empelde H-Gas,DE,51.11,10.38,centroid
+PRD-00231,Aggregated Production Sites (ES),ES,40.24,-3.65,centroid
+PRD-00330,TEREGA Biomethane Production Pool,FR,46.6,2.21,centroid
+PRD-00331,GRTgaz aggregated producers (FR),FR,46.6,2.21,centroid
+DIS-00053,VFL,GR,39.5,22.3,centroid
+FNC-00214,THERMOILEKTRIKI KOMOTINIS,GR,41.0660135,25.5084441,geocoded
+DIS-00018,Agioi Theodoroi,GR,35.5361496,23.9308168,geocoded
+UGS-00023,UGS - IT - Snam Rete Gas/Stogit Adriatica,IT,38.3536832,15.852978,geocoded
+UGS-00266,Etzel (DE) (Crystal) / Oude Statenzijl (NL),NL,52.1718847,5.3931734,geocoded
+UGS-00270,Epe (DE) (Nuon) / Enschede (NL),NL,52.3270371,5.9631945,geocoded
+UGS-00424,GIM Kawerna,PL,51.95,19.15,centroid
+UGS-00425,GIM Sanok,PL,51.95,19.15,centroid
+ITP-00440,GMS Caushany,UA,48.8,31.17,centroid
+DIS-00075,Balgray,GB,55.7870903,-4.3814637,geocoded
+DIS-00152,Roudham Heath,GB,52.4601786,0.8420179,geocoded
+DIS-00153,Royston,GB,52.0472741,-0.0246467,geocoded
+DIS-00155,Saltwick Pressure Controlled,GB,54.0,-2.5,centroid
+ITP-00428,Grebenyky,UA,48.8,31.17,centroid
+FNC-00016,Aggregated exits NGTN (BG),BG,42.73,25.49,centroid
+UGS-00399,Jemgum (DE) (astora) / Jemgum I (GASCADE),DE,53.2667955,7.3834995,geocoded
+UGS-00293,Epe (DE) (Trianel) / Epe (UGS-A) IV (Thyssengas),DE,52.1799123,7.0395017,geocoded
+ITP-00112,Eynatten 1 (BE) // Lichtenbusch / Raeren (DE),BE,50.7124922,6.1224775,geocoded
+ITP-00523,Ronneburg,DE,50.8630523,12.1809073,geocoded
+UGS-00300,Jemgum (DE) (EWE) / Leer Mooräcker 4 (700096 Jemgum I UGS-A),DE,53.2667955,7.3834995,geocoded
+FNC-00203,Aggregated Final Consumers DE (GASCADE),DE,51.11,10.38,centroid
+ITP-00056,Oberkappel (GRTgaz D),DE,47.9613292,9.1891665,geocoded
+ITP-00073,Waidhaus (GRTgaz D),DE,49.6475509,12.4903989,geocoded
+PRD-00168,Production (DE) (GUD) L-Gas-Summe Produktion,DE,51.11,10.38,centroid
+UGS-00389,Nüttermoor (DE) (EWE) H / UGS Nüttermoor H (GUD),DE,53.2626188,7.4177345,geocoded
+PRD-00222,Dötlingen Production (DE),DE,51.11,10.38,centroid
+PRD-00225,Barrien (DE),DE,52.9404843,8.8277829,geocoded
+PRD-00229,Unterlüss Production (DE),DE,51.11,10.38,centroid
+ITP-00069,Waidhaus (OGE),DE,49.6475509,12.4903989,geocoded
+ITP-00282,Kiefersfelden-Kufstein,DE,51.11,10.38,centroid
+UGS-00273,Haiming 2 7F/bn,DE,51.11,10.38,centroid
+ITP-00137,Obergailbach (FR) / Medelsheim (DE),DE,51.11,10.38,centroid
+DIS-00023,Aloyminion III,GR,39.5,22.3,centroid
+DIS-00031,Katerini,GR,40.2713616,22.5087618,geocoded
+DIS-00045,SALFA Ano Liossia,GR,39.5,22.3,centroid
+PRD-00157,Production H-Gas MOL,HU,47.16,19.5,centroid
+ITP-00060,Zevenaar (OGE),DE,50.4831147,8.2790213,geocoded
+FNC-00013,Industrial Consumers (NL),NL,52.13,5.29,centroid
+FNC-00014,Private Distribution Companies (PDC) (NL),NL,52.13,5.29,centroid
+DIS-00077,Bishop Auckland,GB,54.6640762,-1.6752864,geocoded
+DIS-00182,Yelverton,GB,52.5749125,1.3809804,geocoded
+ITP-00079,Murfeld (AT) / Ceršak (SI),AT,47.0230044,15.4598687,geocoded
+ITP-00010,Brandov-OPAL (DE),CZ,49.82,15.47,centroid
+ITP-00203,Lampertheim IV,DE,49.5944958,8.4674561,geocoded
+ITP-00192,Emsbüren-Berge,DE,52.3854996,7.2723791,geocoded
+LNG-00005,Alveringem,BE,51.0119984,2.7105025,geocoded
+ITP-00071,Haanrade,DE,51.11,10.38,centroid
+UGS-00295,Epe (DE) (KGE) / Gronau Epe 11 (UGS-E),DE,52.1799123,7.0395017,geocoded
+ITP-00107,Bunde (DE) / Oude Statenzijl (L) (NL) (GUD),DE,53.184017,7.2695448,geocoded
+ITP-00109,Ellund (GUD),DE,54.794602,9.3107737,geocoded
+ITP-00191,Drohne GUD / OGE,DE,51.11,10.38,centroid
+ITP-00200,Nordlohne,DE,52.5246389,7.2526631,geocoded
+ITP-00306,Zone L-Gas GUD/OGE,DE,51.9500906,7.6416596,geocoded
+UGS-00385,Jemgum (DE) (EWE) / UGS Jemgum EWE (GUD),DE,53.2667955,7.3834995,geocoded
+UGS-00534,UGS Nuettermoor H (Mooraecker),DE,53.2626188,7.4177345,geocoded
+FNC-00206,Final Consumers DE GTG Nord H Gas,DE,51.11,10.38,centroid
+ITP-00118,Bunde (DE) / Oude Statenzijl (L) (NL) (GTG Nord),DE,53.184017,7.2695448,geocoded
+ITP-00068,Bocholtz (Fluxys TENP),DE,50.8170419,6.0227705,geocoded
+PRD-00021,Schneeren,DE,52.5334673,9.3319121,geocoded
+PRD-00155,Nowega Zone Production,DE,51.11,10.38,centroid
+PRD-00224,Böstlingen (DE),DE,52.8268477,9.7025773,geocoded
+PRD-00234,Nowega Aggregation Production,DE,51.11,10.38,centroid
+UGS-00314,UGS Empelde,DE,52.3405165,9.6625415,geocoded
+ITP-00006,Oberkappel (OGE),DE,47.9613292,9.1891665,geocoded
+ITP-00047,Medelsheim (DE) / Obergailbach (FR) (OGE),DE,49.1444166,7.2672779,geocoded
+ITP-00244,Tegelen,DE,51.11,10.38,centroid
+PRD-00200,Production (OGE) (DE),DE,49.363945,7.7840427,geocoded
+UGS-00050,Haiming 2 7F /OGE,DE,51.11,10.38,centroid
+FNC-00042,Final Consumers aggregated,DE,51.11,10.38,centroid
+ITP-00206,Pfronten,DE,47.5813782,10.5579673,geocoded
+FNC-00046,Final Consumers Aggregated (exit) (DE),DE,51.11,10.38,centroid
+ITP-00451,Brandov / LBTG (exempted transmission),DE,51.11,10.38,centroid
+ITP-00494,Misso / Estonia,EE,57.6019729,27.2286243,geocoded
+ITP-00064,Badajoz (ES) / Campo Maior (PT),ES,38.878187,-6.9701115,geocoded
+UGS-00024,BASIC UGS - AASS Unificado,ES,40.24,-3.65,centroid
+FNC-00015,TEREGA Delivery Pool - Industrials (FR),FR,46.6,2.21,centroid
+DIS-00197,GRTgaz aggregated distribution consumers,FR,46.6,2.21,centroid
+FNC-00202,GRTgaz aggregated end consumers (industrial and distribution),FR,46.6,2.21,centroid
+ITP-00152,Blaregnies (BE) / Taisnières (H) (FR) (Segeo/Troll),BE,50.357777,3.8980429,geocoded
+UGS-00287,Sud-Atlantique,FR,48.8837012,2.2473863,geocoded
+VTP-00009,PEG SUD,FR,47.5745786,1.336052,geocoded
+DIS-00027,Energiaki Thess. (ELPE),GR,39.5,22.3,centroid
+DIS-00028,Heron II,GR,38.2786829,23.3277416,geocoded
+DIS-00030,Karditsa,GR,39.3649796,21.923576,geocoded
+DIS-00034,Kilkis,GR,40.9935874,22.8741455,geocoded
+DIS-00037,Komotini(PPC),GR,41.1182,25.4035708,geocoded
+DIS-00042,Motor Oil II,GR,37.9173097,23.0752541,geocoded
+DIS-00044,Platy,GR,40.6365676,22.529562,geocoded
+DIS-00046,SALFA Anthousa,GR,39.5,22.3,centroid
+DIS-00048,Spata,GR,37.9613997,23.915915,geocoded
+DIS-00051,Thriassio,GR,38.0716664,23.5325615,geocoded
+DIS-00052,Trikala,GR,39.5560869,21.7678844,geocoded
+DIS-00055,Volos,GR,39.3624833,22.9401864,geocoded
+DIS-00056,Xanthi,GR,41.13805,24.8864089,geocoded
+DIS-00199,KOSMIO-GR,GR,35.5154555,24.0189289,geocoded
+DIS-00207,KORINTHOS,GR,37.9385413,22.9273768,geocoded
+FNC-00212,ALOYMINION IV,GR,39.5,22.3,centroid
+VTP-00042,HTP (Hellenic Trading Point),GR,39.5,22.3,centroid
+FNC-00018,Final Consumers and Distribution (HR),HR,45.1,15.8,centroid
+DIS-00005,Distribution (IT),IT,44.9836638,7.5066568,geocoded
+FNC-00006,Thermal Plants (IT),IT,42.5,12.5,centroid
+ITP-00288,SRG Delivery to other transmission networks,IT,42.5,12.5,centroid
+DIS-00194,Public Distribution (LU),LU,49.77,6.1,centroid
+FNC-00041,Industrial Clients (LU),LU,49.77,6.1,centroid
+PRD-00242,LV domestic production,LV,56.88,24.6,centroid
+ITP-00554,VIP TTF-GASPOOL H,DE,50.589395,6.2612001,geocoded
+UGS-00301,Wolfersberg UGS,DE,50.1411541,9.5434765,geocoded
+FNC-00037,Estonia Final Consumers Point,EE,58.59,25.01,centroid
+ITP-00052,Valença do Minho (PT) / Tuy (ES),ES,40.24,-3.65,centroid
+DIS-00188,TEREGA Delivery Pool - Distribution (FR),FR,46.6,2.21,centroid
+DIS-00033,Keratsini(PPC),GR,37.9650175,23.6207952,geocoded
+DIS-00050,Thisvi,GR,35.2969178,25.4232237,geocoded
+DIS-00054,VIPE Larissa,GR,39.5,22.3,centroid
+DIS-00205,KAVALA (CITY),GR,40.9369224,24.4122766,geocoded
+FNC-00204,ELPE-VEE,GR,39.5,22.3,centroid
+ITP-00042,Rogatec,HR,45.1,15.8,centroid
+DIS-00196,Aggregated Distribution (HU),HU,47.16,19.5,centroid
+UGS-00020,UGS-1-Aggregated Storage (HU),HU,47.16,19.5,centroid
+UGS-00021,UGS-2-SZOREG (HU),HU,46.2094781,20.1941063,geocoded
+ITP-00298,Carrickfergus,GB,54.7136165,-5.8073112,geocoded
+ITP-00278,Bizzarone,IT,45.8358747,8.9438646,geocoded
+ITP-00283,Rep. San Marino,IT,42.5,12.5,centroid
+VTP-00013,PSV,IT,42.5,12.5,centroid
+ITP-00100,Korneti,LV,57.5899347,26.9479754,geocoded
+DIS-00201,Local Distribution Companies (LDC) L-gas (NL),NL,52.13,5.29,centroid
+FNC-00208,Industrial Consumers H-gas (NL),NL,52.13,5.29,centroid
+FNC-00210,Industrial Consumers Power H-gas (NL),NL,52.13,5.29,centroid
+ITP-00305,Dinxperlo,NL,51.863757,6.4879872,geocoded
+PRD-00268,Production Green Gas (NL),NL,52.13,5.29,centroid
+UGS-00149,Bergermeer,NL,52.6432591,4.7336099,geocoded
+UGS-00265,Etzel (DE) (EKB) / Oude Statenzijl Etzel (NL),NL,52.1718847,5.3931734,geocoded
+UGS-00267,Etzel (DE) (OMV) Freya / Oude Statenzijl Etzel,NL,52.13,5.29,centroid
+UGS-00396,Jemgum (DE) (EWE) / Oude Statenzijl (NL),NL,52.13,5.29,centroid
+UGS-00499,Epe (DE) (RWE-L) / Enschede (NL) (GTS),NL,52.3270371,5.9631945,geocoded
+ITP-00293,Point of Interconnection (PWP) (PL),PL,51.95,19.15,centroid
+VTP-00034,VTP - Gas Exchange TGPS (PL),PL,51.95,19.15,centroid
+FNC-00002,Final Consumers H-gas (PL),PL,51.95,19.15,centroid
+FNC-00008,Nitrogen Removal Plants (PL),PL,51.95,19.15,centroid
+FNC-00040,Final Consumers - L-gas (PL),PL,51.95,19.15,centroid
+PRD-00218,Domestic Gas Fields - L-gas (PL),PL,51.95,19.15,centroid
+VTP-00036,Aggregated PPG - H gas (PL),PL,51.95,19.15,centroid
+VTP-00037,Aggregated PPG - L-gas (PL),PL,51.95,19.15,centroid
+VTP-00040,VTP - Gas Exchange - L-gas,PL,51.95,19.15,centroid
+ITP-00301,Negru Voda II,RO,43.819144,28.2185873,geocoded
+UGS-00013,VIP Romgaz UGS (RO),RO,44.9385576,26.004367,geocoded
+ITP-00178,Belgorod (RU)/ Ukraine (UA),UA,46.1909823,30.345784,geocoded
+ITP-00179,Pisarevka (RU)/Ukraine (UA),UA,48.0557079,29.0464131,geocoded
+ITP-00180,Platovo (RU) / Ukraine (UA),UA,48.1207675,39.0138312,geocoded
+ITP-00182,Serebryanka (RU) / Ukraine (UA),UA,48.92074,38.12805,geocoded
+ITP-00429,Oleksiivka,UA,50.5540647,26.4216897,geocoded
+ITP-00443,Parkhomenko (RU) / (UA),UA,48.5807871,39.7194657,geocoded
+ITP-00445,Kobryn,UA,48.8,31.17,centroid
+ITP-00446,Mozyr,UA,48.8,31.17,centroid
+DIS-00064,Alrewas (EM),GB,52.7322867,-1.7494608,geocoded
+DIS-00066,Armadale,GB,58.5511947,-4.0880897,geocoded
+DIS-00082,Braishfield B,GB,51.024305,-1.4665368,geocoded
+DIS-00089,Coffinswell,GB,50.5073692,-3.5684326,geocoded
+DIS-00090,Coldstream,GB,55.6511811,-2.252957,geocoded
+DIS-00093,Dowlais,GB,51.7625134,-3.3555584,geocoded
+DIS-00094,Drointon,GB,52.8395498,-1.9665526,geocoded
+DIS-00095,Drum,GB,53.2076133,-3.9353106,geocoded
+DIS-00097,Easton Grey,GB,51.585143,-2.173994,geocoded
+DIS-00098,Ecclestone,GB,51.553865,-0.2879398,geocoded
+DIS-00099,Elton,GB,53.2754849,-2.8121206,geocoded
+DIS-00104,Ganstead,GB,53.7918565,-0.2589739,geocoded
+DIS-00109,Guyzance,GB,55.3294134,-1.668942,geocoded
+DIS-00118,Keld,GB,54.405855,-2.1664319,geocoded
+DIS-00122,Langholm,GB,55.1505895,-2.9983313,geocoded
+DIS-00124,Little Burdon,GB,54.4603826,-1.1773133,geocoded
+DIS-00141,Partington,GB,53.4176692,-2.4297668,geocoded
+DIS-00142,Paull,GB,53.6846257,-0.1781612,geocoded
+DIS-00144,Peters Green,GB,51.8595363,-0.3435533,geocoded
+DIS-00145,Peters Green South Mimms,GB,54.0,-2.5,centroid
+DIS-00154,Rugby,GB,52.3726682,-1.2620038,geocoded
+DIS-00156,Saltwick Volumetric Controlled,GB,54.0,-2.5,centroid
+DIS-00158,Seabank (DN),GB,54.8281794,-4.740107,geocoded
+DIS-00160,Shustoke,GB,52.5147148,-1.6660875,geocoded
+DIS-00165,Stratford-upon-Avon,GB,52.1927803,-1.70634,geocoded
+DIS-00184,Cambridge,GB,52.1975846,0.1391537,geocoded
+ITP-00091,Easington,GB,51.7871889,-1.0051337,geocoded
+ITP-00436,Bacton AGG,GB,54.0,-2.5,centroid
+PRD-00152,Burton Point,GB,53.2629777,-3.0444844,geocoded
+PRD-00156,Bacton (UKCS),GB,52.8412753,1.4458815,geocoded
+UGS-00217,Deborah Storage (Bacton),GB,53.2581552,-0.7303783,geocoded
+UGS-00279,Aldbrough,GB,53.8272612,-0.1219437,geocoded
+UGS-00281,Hole House Farm,GB,52.329108,-1.7603739,geocoded
+UGS-00405,Avonmouth Max Refill,GB,54.0,-2.5,centroid
+DIS-00017,PTL Stranraer,GB,54.0,-2.5,centroid
+PRD-00162,Production (RO),RO,45.7936208,22.9212578,geocoded
+DIS-00078,Blaby,GB,52.5730818,-1.1648589,geocoded
+DIS-00108,Great Wilbraham,GB,52.194124,0.2651614,geocoded
+DIS-00140,Pannal,GB,53.9598701,-1.5356526,geocoded
+DIS-00159,Shorne,GB,51.4269374,0.4425298,geocoded
+FNC-00045,Final Consumers DE GTG Nord L Gas,DE,51.11,10.38,centroid
+PRD-00227,Lehringen (DE),DE,52.8825054,9.4010201,geocoded
+ITP-00308,Haiming 2-RAGES/bn,DE,51.11,10.38,centroid
+ITP-00097,Nybro,DK,55.7728675,12.4734166,geocoded
+FNC-00043,Aggregated Distribution + Final Customers Exits (ES),ES,40.24,-3.65,centroid
+FNC-00201,GRTgaz aggregated industrial consumers,FR,46.6,2.21,centroid
+DIS-00025,Drama,GR,41.149912,24.1468836,geocoded
+UGS-00028,UGS Croatia,HR,45.3658443,15.6575209,geocoded
+PRD-00154,IT - Indigenous Production,IT,42.5,12.5,centroid
+UGS-00008,UGS - IT - Snam Rete Gas/STOGIT,IT,38.3536832,15.852978,geocoded
+ITP-00031,Ellund (OGE),DE,54.794602,9.3107737,geocoded
+ITP-00243,Narva,EE,59.3767458,28.1919315,geocoded
+DIS-00019,Alexandroupolis,GR,40.845666,25.8778814,geocoded
+DIS-00022,Aloyminion II,GR,39.5,22.3,centroid
+DIS-00029,Heronas,GR,39.5,22.3,centroid
+DIS-00041,Motor Oil,GR,37.9173097,23.0752541,geocoded
+DIS-00200,MEGALOPOLI,GR,37.4012364,22.1356726,geocoded
+DIS-00187,Local Distribution Companies (LDC) (NL),NL,52.13,5.29,centroid
+ITP-00063,Julianadorp (GTS) /Balgzand (BBL),NL,52.8907035,4.7446131,geocoded
+ITP-00151,Vlieghuis,NL,52.6588371,6.8377757,geocoded
+ITP-00254,Poppel (BE) / Zandvliet-L (NL),NL,51.4560018,5.4636813,geocoded
+UGS-00160,Alkmaar,NL,52.6008538,4.8170994,geocoded
+DIS-00204,Zlate Hory,PL,51.95,19.15,centroid
+UGS-00426,IM Wierzchowice,PL,51.4788662,17.3396144,geocoded
+VTP-00018,VTP - Gas Exchange H-gas (PL),PL,51.95,19.15,centroid
+VTP-00020,VTP - OTC - H-gas (PL),PL,51.95,19.15,centroid
+FNC-00001,Final Consumers (PT),PT,39.55,-8.0,centroid
+ITP-00441,Volchansk (RU) / Ukraine (UA),UA,50.2928843,36.9370028,geocoded
+ITP-00444,Lymanske (UA) / (MD),UA,46.6618481,29.9760782,geocoded
+DIS-00088,Cirencester,GB,51.7171029,-1.9661616,geocoded
+DIS-00091,Corbridge,GB,54.9740218,-2.0175509,geocoded
+DIS-00100,Evesham,GB,52.0940158,-1.9483083,geocoded
+DIS-00105,Gilwern,GB,51.8255754,-3.0927521,geocoded
+DIS-00106,Glenmavis,GB,55.8864105,-3.9958428,geocoded
+DIS-00111,Holmes Chapel,GB,53.1985935,-2.3618324,geocoded
+DIS-00115,Ilchester,GB,51.0029053,-2.6823645,geocoded
+DIS-00119,Kenn,GB,50.6586147,-3.5286291,geocoded
+DIS-00121,Kirkstead,GB,53.1401097,-0.2168619,geocoded
+DIS-00123,Leamington,GB,52.2913394,-1.536404,geocoded
+DIS-00126,Lockerbie,GB,55.1218578,-3.355237,geocoded
+DIS-00127,Lower Quinton,GB,52.1218545,-1.7407786,geocoded
+DIS-00134,Market Harborough,GB,52.4777114,-0.9208575,geocoded
+DIS-00136,Melkinthorpe,GB,54.6201819,-2.6889487,geocoded
+DIS-00143,Peterborough Eye (Tee),GB,52.6088657,-0.1890209,geocoded
+DIS-00168,Thornton Curtis,GB,53.646376,-0.3565883,geocoded
+DIS-00172,Tur Langton,GB,52.5443338,-0.9472091,geocoded
+DIS-00173,Walesby,GB,53.4162893,-0.2950299,geocoded
+DIS-00175,West Winch,GB,52.7086615,0.4076104,geocoded
+DIS-00183,Burnhervie,GB,57.2649183,-2.4470814,geocoded
+ITP-00284,Theddlethorpe,GB,53.3646224,0.2231586,geocoded
+LNG-00007,Teesside,GB,54.5094107,-1.4247903,geocoded
+LNG-00008,Isle of Grain,GB,51.4540158,0.6979607,geocoded
+LNG-00049,Milford Haven,GB,51.7117492,-5.0293161,geocoded
+UGS-00275,Humbly Grove,GB,51.2052519,-0.9871117,geocoded
+UGS-00277,Cheshire Storage,GB,53.2141028,-2.4717701,geocoded
+UGS-00404,Dynevor Arms,GB,51.5194751,-3.339743,geocoded
+UGS-00406,Partington Max Refill,GB,54.0,-2.5,centroid
+ITP-00077,Twynholm,GB,54.8668706,-4.0816197,geocoded
+DIS-00065,Alrewas (WM),GB,52.7322867,-1.7494608,geocoded
+DIS-00081,Braishfield A,GB,51.0227238,-1.452357,geocoded
+DIS-00086,Caldecott,GB,51.6636168,-1.2903561,geocoded
+DIS-00096,Dyffryn Clydach,GB,51.6759332,-3.8368566,geocoded
+DIS-00117,Ipsden 2,GB,51.5652652,-1.0691247,geocoded
+DIS-00150,Ross (SW),GB,55.8380097,-2.0625284,geocoded
+DIS-00162,Soutra,GB,56.7371744,-2.9062725,geocoded
+DIS-00164,Stranraer,GB,54.9044332,-5.026204,geocoded
+DIS-00178,Whitwell,GB,54.3878013,-1.5657456,geocoded
+UGS-00181,Holford,GB,51.1633379,-3.2087443,geocoded
+UGS-00400,Bacton (Baird),GB,52.8412753,1.4458815,geocoded
+DIS-00092,Cowpen Bewley,GB,54.6156303,-1.2574446,geocoded
+DIS-00085,Burley Bank,GB,53.9036563,-1.7876181,geocoded
+DIS-00116,Ipsden,GB,51.5652652,-1.0691247,geocoded
+UGS-00408,Hatfield Moor Max Refill,GB,54.0,-2.5,centroid
+DIS-00113,Humbleton,GB,53.7918934,-0.1363539,geocoded
+UGS-00282,Hornsea,GB,53.9134596,-0.1689412,geocoded
+ITP-00424,Alexandroupolis LNG,,,,
+ITP-00557,Ananiv (UA) (MD),,47.7161562,29.9634987,geocoded
+LNG-00047,Dunkerque LNG,BE,50.64,4.67,centroid
+UGS-00014,UGS Skallen (SE),,62.3327955,14.5315432,geocoded
+UGS-00052,UGS Banatski Dvor (RS),,45.5237849,20.5127277,geocoded
+UGS-00178,Hole House Farm (Storage),GB,52.329108,-1.7603739,geocoded
+UGS-00327,UGS Cetatea de Balta,,46.2176296,24.1781476,geocoded
+UGS-00421,Glenmavis (LNG),GB,55.8864105,-3.9958428,geocoded
+UGS-00422,Partington (LNG),GB,53.4176692,-2.4297668,geocoded
+UGS-00423,Hornsea (Storage),,53.9134596,-0.1689412,geocoded
+UGS-00443,Virtual Point Gas Storage Denmark,,,,
+VTP-00001,GTF (Bilateral Trading Point),,,,
+VTP-00004,NPTF,,,,
+VTP-00006,NBP,,52.2357552,21.0150822,geocoded
+VTP-00010,Point Exchange Gas - TEREGA,,,,
+VTP-00025,Zeebrugge Trading Point L-Zone,,,,
+VTP-00045,THE VTP (DE),,,,
+LNG-00078,STADE HAFEN (FSRU) - LNG,DE,51.11,10.38,centroid
+UGS-00299,Jemgum (DE) (EWE) / Leer Mooräcker 3 (700096 Jemgum I UGS-E),DE,53.2667955,7.3834995,geocoded
+ITP-00102,Bunde (DE) / Oude Statenzijl (H) (NL) (GUD),DE,53.184017,7.2695448,geocoded
+ITP-00193,Emsbüren RG (L-gas),DE,52.392767,7.2959116,geocoded
+UGS-00365,Epe (DE) (Trianel) / UGS Gronau-Epe H1,DE,52.1799123,7.0395017,geocoded
+UGS-00274,Haidach (AT) / Haidach USP (DE),DE,48.8823281,8.7374085,geocoded
+UGS-00487,Speicher Reckrod,DE,50.7751551,9.795001,geocoded
+UGS-00497,Speicher Frankenthal,DE,49.5353466,8.3541391,geocoded
+FNC-00217,Joint Exit Zone,DK,56.0,9.5,centroid
+ITP-00018,Larrau,ES,43.2944553,-2.9958872,geocoded
+VTP-00043,TVB,ES,40.24,-3.65,centroid
+DIS-00032,Kavala,GR,40.9369224,24.4122766,geocoded
+DIS-00206,LIVADEIA,GR,38.438148,22.8790519,geocoded
+UGS-00475,Italgasstorage (IT),IT,42.5,12.5,centroid
+DIS-00039,Larissa,GR,39.6383092,22.4160706,geocoded
+DIS-00047,Serres,GR,41.0910711,23.5498031,geocoded
+DIS-00203,TRIPOLI,GR,37.5102911,22.3724241,geocoded
+FNC-00205,Latvia domestic consumption,LV,56.88,24.6,centroid
+FNC-00209,Industrial Consumers L-gas (NL),NL,52.13,5.29,centroid
+FNC-00211,Industrial Consumers Power L-gas (NL),NL,52.13,5.29,centroid
+ITP-00516,Zone Oude Statenzijl H,NL,53.2007285,7.2077464,geocoded
+LNG-00068,Eems Energy Terminal,NL,52.13,5.29,centroid
+UGS-00145,Grijpskerk,NL,53.2638942,6.3061336,geocoded
+UGS-00269,Epe (DE) / Enschede (NL),NL,52.3270371,5.9631945,geocoded
+VTP-00038,Aggregated PPG - TGPS (PL),PL,51.95,19.15,centroid
+DIS-00193,Aggregated Distribution - L-gas (PL),PL,51.95,19.15,centroid
+ITP-00543,Compulsory Stocks Exit Point (PL) (WPWYzo),PL,51.95,19.15,centroid
+DIS-00001,Distribution (PT),PT,40.894173,-8.4833994,geocoded
+FNC-00010,Final Consumers (RO),RO,45.8,24.97,centroid
+ITP-00183,Sokhranovka (RU) / Ukraine (UA),UA,48.8,31.17,centroid
+ITP-00649,VIP Exit to Final Consumers (UA) / (MD),UA,48.8,31.17,centroid
+DIS-00067,Aspley,GB,52.976386,-1.2029574,geocoded
+DIS-00070,Audley (WM),GB,53.0535042,-2.302504,geocoded
+DIS-00072,Aylesbeare,GB,50.720377,-3.3628433,geocoded
+DIS-00103,Fiddington,GB,51.1590228,-3.1215869,geocoded
+DIS-00110,Hardwick,GB,51.8623915,-0.8433467,geocoded
+DIS-00131,Maelor,GB,53.0473697,-3.0082931,geocoded
+DIS-00132,Malpas,GB,53.021809,-2.7651595,geocoded
+DIS-00135,Matching Green,GB,51.777309,0.2235101,geocoded
+DIS-00137,Mickle Trafford,GB,53.2217842,-2.8324698,geocoded
+DIS-00138,Milwich,GB,52.8881892,-2.0424962,geocoded
+DIS-00151,Ross (WM),GB,55.8380097,-2.0625284,geocoded
+DIS-00169,Thrintoft,GB,54.3430614,-1.5118884,geocoded
+DIS-00171,Towton,GB,53.8492612,-1.2684599,geocoded
+DIS-00174,Warburton,GB,53.4021066,-2.4566604,geocoded
+DIS-00180,Winkfield (SE),GB,51.4424334,-0.6977394,geocoded
+DIS-00185,Crawley Down,GB,51.1248515,-0.0777491,geocoded
+LNG-00054,Glenmavis LNG,GB,54.0,-2.5,centroid
+LNG-00055,Partington LNG,GB,54.0,-2.5,centroid
+UGS-00216,Stublach,GB,53.2303078,-2.433038,geocoded
+UGS-00280,Hatfield Moor Storage,GB,53.542805,-0.9635423,geocoded
+UGS-00402,Barrow (Gateway),GB,54.1113351,-3.2289494,geocoded
+UGS-00407,Glenmavis Max Refill,GB,54.0,-2.5,centroid
+ITP-00496,Moffat (NI),GB,55.3332407,-3.444357,geocoded
+PRD-00196,Production (NL),NL,50.9543452,5.7981991,geocoded
+ITP-00022,St. Fergus,GB,57.5599028,-1.8424157,geocoded
+DIS-00015,Greater Belfast,GB,54.6468835,-5.9204197,geocoded
+DIS-00166,Sutton Bridge,GB,53.9203178,-0.9281904,geocoded
+PRD-00151,Barrow,GB,54.1113351,-3.2289494,geocoded
+PRD-00202,Aggregate Production H-Gas (Thyssengas),DE,51.11,10.38,centroid
+FNC-00032,Final Consumers (DE) (OGE),DE,51.11,10.38,centroid
+UGS-00444,Zone MND / OGE (DE),DE,49.7424844,8.6015678,geocoded
+ITP-00452,Brandov / OPAL,DE,51.11,10.38,centroid
+PRD-00209,Estonia Production Point,EE,59.4112506,24.7368769,geocoded
+DIS-00036,Komotini,GR,41.1182,25.4035708,geocoded
+DIS-00038,Lamia,GR,38.8993832,22.433582,geocoded
+DIS-00043,Oinofyta,GR,38.3074629,23.6382036,geocoded
+PRD-00197,Production (HR),HR,44.1301339,15.2302162,geocoded
+PRD-00235,Exit for Blending (HU),HU,47.16,19.5,centroid
+PRD-00236,Aggregated Single Production (HU),HU,47.16,19.5,centroid
+FNC-00044,Ten Towns Exit Point (NI),GB,54.0,-2.5,centroid
+UGS-00316,Speicher Fronhofen,DE,49.9917158,7.4653744,geocoded
+DIS-00024,Athens,GR,37.9755648,23.7348324,geocoded
+FNC-00005,Industrial Consumers (IT),IT,42.5,12.5,centroid
+VTP-00005,IBP,IE,53.2,-7.7,centroid
+DIS-00202,Local Distribution Companies (LDC) H-gas (NL),NL,52.13,5.29,centroid
+UGS-00001,Nüttermoor (DE) (EWE) H / Oude Statenzijl (H) (NL),NL,52.13,5.29,centroid
+UGS-00138,Zuidwending,NL,53.0955202,6.9331766,geocoded
+UGS-00146,Norg (UGS),NL,53.0663318,6.4594921,geocoded
+UGS-00268,Nüttermoor H1 and H4 (DE) (EWE) Renato / Oude Statenzijl (NL),NL,52.13,5.29,centroid
+UGS-00395,Jemgum (DE) (astora) / Oude Statenzijl (NL),NL,52.13,5.29,centroid
+VTP-00035,VTP - OTC - TGPS (PL),PL,51.95,19.15,centroid
+DIS-00013,Aggregated Distribution - H-gas (PL),PL,51.95,19.15,centroid
+DIS-00195,Branice Czechy,PL,51.95,19.15,centroid
+FNC-00007,Gas mixing facilities (PL),PL,51.95,19.15,centroid
+ITP-00177,Vyrava,PL,51.95,19.15,centroid
+PRD-00153,Domestic Gas Fields (PL),PL,51.95,19.15,centroid
+PRD-00219,Nitrogen Removal Plants - L-gas (PL),PL,51.95,19.15,centroid
+UGS-00322,Magazyn LNG Janowice,PL,51.95,19.15,centroid
+VTP-00032,VTP - OTC - L-gas (PL),PL,51.95,19.15,centroid
+UGS-00010,Carriço,PT,39.9849505,-8.8013235,geocoded
+DIS-00058,Distribution (RO),RO,45.8134592,21.2090609,geocoded
+ITP-00302,Negru Voda III,RO,45.8,24.97,centroid
+UGS-00332,UGS Targu Mures,RO,46.5446253,24.561196,geocoded
+DIS-00059,Distribution (SI),SI,46.05,14.8,centroid
+ITP-00181,Prokhorovka (RU) / Ukraine (UA),UA,49.868999,27.184641,geocoded
+ITP-00185,Valuyki (RU) / Ukraine (UA),UA,48.8,31.17,centroid
+ITP-00442,Lozne,UA,49.8642,38.82843,geocoded
+DIS-00068,Asselby,GB,53.742166,-0.9069345,geocoded
+DIS-00069,Audley (NW),GB,53.0535042,-2.302504,geocoded
+DIS-00071,Austrey,GB,52.6560378,-1.5674874,geocoded
+DIS-00073,Bacton,GB,52.8412753,1.4458815,geocoded
+DIS-00074,Baldersby,GB,54.1968997,-1.4524141,geocoded
+DIS-00079,Blackrod,GB,53.5938388,-2.5804141,geocoded
+DIS-00080,Blyborough,GB,53.4382298,-0.5929338,geocoded
+DIS-00083,Brisley,GB,52.7559129,0.8873673,geocoded
+DIS-00087,Careston,GB,56.7332926,-2.7610213,geocoded
+DIS-00101,Farningham,GB,51.3747477,0.2356021,geocoded
+DIS-00107,Gosberton,GB,52.869059,-0.161089,geocoded
+DIS-00112,Horndon,GB,50.6014899,-4.0914435,geocoded
+DIS-00114,Hume,GB,55.6655656,-2.4713911,geocoded
+DIS-00120,Kinknockie,GB,57.4550617,-1.9880951,geocoded
+DIS-00125,Littleton Drew,GB,51.520526,-2.2440592,geocoded
+DIS-00128,Lupton,GB,54.2423161,-2.6550947,geocoded
+DIS-00130,Lyneham (Choakford),GB,51.8853672,-1.591399,geocoded
+DIS-00133,Mappowder,GB,50.860511,-2.3799705,geocoded
+DIS-00139,Netherhowcleugh,GB,54.0,-2.5,centroid
+DIS-00146,Pickering,GB,54.2456591,-0.7765631,geocoded
+DIS-00147,Pitcairngreen,GB,56.4265216,-3.5178999,geocoded
+DIS-00148,Pucklechurch,GB,51.4860593,-2.4341547,geocoded
+DIS-00163,St Fergus,GB,57.5599028,-1.8424157,geocoded
+DIS-00167,Tatsfield,GB,51.284285,0.0420497,geocoded
+DIS-00177,Wetheral,GB,54.8720132,-2.8299924,geocoded
+DIS-00179,Winkfield (NT),GB,51.4424334,-0.6977394,geocoded
+FNC-00011,Industrial Offtakes (UK),GB,54.0,-2.5,centroid
+FNC-00012,Power Stations (UK),GB,51.4796154,-0.1429709,geocoded
+ITP-00279,Hatfield Moor OnShore,GB,54.0,-2.5,centroid
+ITP-00492,Bacton IPs,GB,54.0,-2.5,centroid
+LNG-00053,Avonmouth LNG,GB,54.0,-2.5,centroid
+UGS-00182,Hill Top Farm,GB,52.6756657,-1.0597811,geocoded
+UGS-00276,Caythorpe Onshore,GB,54.0,-2.5,centroid
+UGS-00278,Fleetwood,GB,53.9246318,-3.0076372,geocoded
+UGS-00401,Barrow (Bains),GB,54.1113351,-3.2289494,geocoded
+DIS-00016,Lisburn,GB,54.5112856,-6.046717,geocoded
+DIS-00102,Farningham B,GB,51.3780064,0.2253746,geocoded
+DIS-00129,Luxborough Lane,GB,51.6151054,0.0648391,geocoded
+DIS-00170,Towlaw,GB,54.0,-2.5,centroid
+DIS-00176,Weston Point,GB,53.3253508,-2.7533575,geocoded
+UGS-00409,Hornsea Max Refill,GB,54.0,-2.5,centroid
+UGS-00383,UGS Harsefeld,DE,53.453232,9.502652,geocoded
+ITP-00053,Karksi,LV,56.88,24.6,centroid
+DIS-00157,Samlesbury,GB,53.7618422,-2.6025857,geocoded
+DIS-00186,Lauderhill,GB,55.7177459,-2.7691424,geocoded
+DIS-00003,Distribution (FR North),,,,
+FNC-00213,Luxembourg Power Plants (LU),,,,
+FNC-00036,Final consumers (BE) (Fluxys) Power Plants L-zone,,,,
+ITP-00035,Zvornik,,44.3854067,19.1027717,geocoded
+ITP-00210,Emden (NPT),DE,53.3670541,7.2058304,geocoded
+ITP-00531,IP Greece - Italy,,,,
+ITP-00678,Roskovec,,40.7381523,19.7034693,geocoded
+LNG-00059,Sardinia LNG,,,,
+UGS-00006,Lille Torup,,56.6434583,9.4018346,geocoded
+UGS-00007,UGS Kinsale SouthWest (IE),,,,
+UGS-00069,Dolni Bojanovice,,48.858608,17.0285852,geocoded
+UGS-00214,Stenlille,,55.5399115,11.5921211,geocoded
+UGS-00308,UGS Bernburg,,51.7939656,11.7373854,geocoded
+UGS-00309,UGS Bad Lauchstädt,,51.3874297,11.8679537,geocoded
+UGS-00320,UGS Katharina,,50.0190467,14.5219993,geocoded
+UGS-00414,Burton Agnes (Caythorpe),,54.051197,-0.3171407,geocoded
+UGS-00419,Avonmouth (LNG),GB,51.498926,-2.695544,geocoded
+UGS-00427,UGS OMV Storage Pool (AT),,,,
+UGS-00428,UGS RAG Storage Pool (AT),,,,
+UGS-00458,Epe (DE) (Uniper) H-Gas,DE,52.1619626,7.0039491,geocoded
+UGS-00459,Epe (DE) (Trianel),DE,52.1799123,7.0395017,geocoded
+VTP-00002,TTF,,,,
+VTP-00007,PVB,,48.9023781,2.5115921,geocoded
+VTP-00015,MGP,,48.8292237,2.3669736,geocoded
+VTP-00016,ZTP (Zeebrugge Trading Point H-Zone),,,,
+VTP-00028,VTP - GAZ-SYSTEM,,51.2780951,15.9325354,geocoded
+VTP-00030,TRADING REGION SOUTH (GRTgaz-TEREGA) France,,,,
+ITP-00291,VIP Kiefersfelden-Pfronten,DE,51.11,10.38,centroid
+FNC-00039,ELPE (HAR),GR,40.682837,22.8865098,geocoded
+DIS-00198,FARSALA,GR,39.2949611,22.384792,geocoded
+DIS-00084,Broxburn,GB,55.9343917,-3.4693866,geocoded
+DIS-00161,Silk Willoughby,GB,52.9703131,-0.4297172,geocoded
+UGS-00235,Rough,GB,54.0494835,-1.947315,geocoded
+UGS-00289,Wytch Farm,GB,50.6693619,-2.0318064,geocoded
+DIS-00076,Bathgate,GB,55.9009224,-3.6414828,geocoded
+PRD-00243,Aggregated Production (terranets bw),DE,51.11,10.38,centroid
+DIS-00035,Kokkina,GR,39.3321086,22.6964738,geocoded
+DIS-00181,Winkfield (SO),GB,51.4424334,-0.6977394,geocoded
+LNG-00081,Pakrineeme LNG,,,,
+UGS-00420,Hatfield Moor (Storage),,53.542805,-0.9635423,geocoded
+VTP-00014,CEGH,,,,
+ITP-00682,VIP THE-PL,DE,50.2754504,9.9099113,geocoded
