@@ -448,6 +448,62 @@ def build_supply_map(origin_code: str, rows: list[dict]):
                              "style": {"backgroundColor": "#172036", "color": "#e6e9f0"}})
 
 
+def build_risk_map(anomalies: list[dict], risk_points: list[dict]):
+    """Risk map: flow-drop anomalies (red) and ongoing-disruption points (amber)
+    over the real pipeline network."""
+    coords = load_coords()
+    layers = []
+    pipelines = load_pipelines()
+    if pipelines:
+        layers.append(pdk.Layer(
+            "GeoJsonLayer", id="pipes_risk", data=pipelines, pickable=False,
+            stroked=True, filled=False, get_line_color=[90, 115, 155, 90],
+            line_width_min_pixels=1))
+
+    dmarks = []
+    for r in risk_points:
+        c = coords.get(r.get("pointKey"))
+        if not c:
+            continue
+        n = r.get("ongoing") or 0
+        dmarks.append({"lon": c[1], "lat": c[0], "radius": 9000 + (n ** 0.5) * 6000,
+                       "tooltip": f"{r.get('label')} — {n} ongoing disruption(s)"})
+    if dmarks:
+        layers.append(pdk.Layer(
+            "ScatterplotLayer", data=dmarks, get_position=["lon", "lat"],
+            get_radius="radius", get_fill_color=[230, 160, 60, 140], pickable=True,
+            stroked=True, get_line_color=[230, 160, 60, 220], line_width_min_pixels=1,
+            radius_min_pixels=3))
+
+    amarks = []
+    for r in anomalies:
+        c = coords.get(r.get("pointKey"))
+        if not c:
+            continue
+        pct = r.get("Change %") or 0
+        sev = min(abs(pct) / 100.0, 1.0)
+        amarks.append({
+            "lon": c[1], "lat": c[0], "radius": 12000 + sev * 22000,
+            "color": [225, int(95 - sev * 70), int(70 - sev * 35), 230],
+            "tooltip": f"{r.get('Point')} — flow {r.get('Baseline GWh/d')}→"
+                       f"{r.get('Recent GWh/d')} GWh/d ({int(pct)}%)"})
+    if amarks:
+        layers.append(pdk.Layer(
+            "ScatterplotLayer", id="anomalies", data=amarks, get_position=["lon", "lat"],
+            get_radius="radius", get_fill_color="color", pickable=True, stroked=True,
+            get_line_color=[255, 255, 255, 200], line_width_min_pixels=1, radius_min_pixels=5))
+
+    allc = [coords[r["pointKey"]] for r in (anomalies + risk_points)
+            if r.get("pointKey") in coords]
+    lat_c = sum(x[0] for x in allc) / len(allc) if allc else 50.0
+    lon_c = sum(x[1] for x in allc) / len(allc) if allc else 10.0
+    view = pdk.ViewState(latitude=lat_c, longitude=lon_c, zoom=3.6, pitch=25)
+    deck = pdk.Deck(layers=layers, initial_view_state=view, map_style="dark",
+                    tooltip={"html": "{tooltip}",
+                             "style": {"backgroundColor": "#172036", "color": "#e6e9f0"}})
+    return deck, len(amarks), len(dmarks)
+
+
 # --- views ------------------------------------------------------------------
 
 def render_overview() -> None:
@@ -754,12 +810,28 @@ def render_watchlist() -> None:
                "analyst should check first. Not a security-of-supply forecast — demand, storage "
                "and domestic production are not in the data.")
 
+    anom = run(Q.FLOW_ANOMALY)
+    riskpts = run(Q.RISK_POINTS)
+
+    st.subheader("🗺️ Risk map")
+    st.markdown(
+        "<span style='color:#e14b43'>● flow drop</span> (size = severity of the drop) &nbsp;|&nbsp; "
+        "<span style='color:#e6a03c'>● ongoing disruption</span> (size = how many) &nbsp;|&nbsp; "
+        "thin lines = real EU gas pipeline network.",
+        unsafe_allow_html=True,
+    )
+    deck, n_a, n_d = build_risk_map(anom, riskpts)
+    st.pydeck_chart(deck, use_container_width=True)
+    st.caption(f"{n_a} flow-drop point(s) and {n_d} ongoing-disruption point(s) mapped "
+               "(points still being geocoded may not appear yet). Hover any marker for detail.")
+
+    st.divider()
     st.subheader("Abnormal flow drops")
     st.caption("Interconnection / cross-border points whose last-7-day average physical flow fell "
                "most versus the earlier window — a possible emerging disruption.")
-    anom = run(Q.FLOW_ANOMALY)
     if anom:
-        st.dataframe(df(anom), use_container_width=True, hide_index=True)
+        adf = df(anom).drop(columns=["pointKey"], errors="ignore")
+        st.dataframe(adf, use_container_width=True, hide_index=True)
         st.caption("Most-negative **Change %** = biggest drop. A point that lost most of its flow "
                    "is worth checking against the ongoing disruptions below.")
     else:

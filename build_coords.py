@@ -62,8 +62,6 @@ def main() -> None:
     client = nc.Neo4jClient()
     rows = client.run(
         """MATCH (p:InfrastructurePoint)
-        WHERE EXISTS { (:Disruption)-[:AFFECTS]->(p) }
-           OR EXISTS { (:SupplyCorridor)-[:INCLUDES_POINT]->(p) }
         WITH DISTINCT p
         RETURN p.sourcePointKey AS pointKey, p.pointLabel AS label,
                p.countryId AS country, p.tsoCountryIds AS tsoCountries"""

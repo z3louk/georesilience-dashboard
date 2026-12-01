@@ -390,11 +390,20 @@ WITH p, cutoff,
      avg(CASE WHEN f.gasDay <= cutoff THEN f.value END) AS baseAvg
 WHERE baseAvg IS NOT NULL AND recentAvg IS NOT NULL AND baseAvg > 1000000
 WITH p, recentAvg, baseAvg, (recentAvg - baseAvg) / baseAvg AS change
-RETURN p.pointLabel AS Point, p.countryId AS Country,
+RETURN p.sourcePointKey AS pointKey, p.pointLabel AS Point, p.countryId AS Country,
        round(baseAvg / 1000000.0, 1) AS `Baseline GWh/d`,
        round(recentAvg / 1000000.0, 1) AS `Recent GWh/d`,
        round(100 * change, 0) AS `Change %`
 ORDER BY `Change %` ASC LIMIT 25
+"""
+
+# Points hit by ONGOING disruptions, with how many — to plot on the risk map.
+RISK_POINTS = """
+MATCH (d:Disruption)-[:AFFECTS]->(p:InfrastructurePoint)
+WHERE d.isOngoing
+RETURN p.sourcePointKey AS pointKey, p.pointLabel AS label,
+       p.countryId AS country, count(DISTINCT d) AS ongoing
+ORDER BY ongoing DESC
 """
 
 # Live risk board: ongoing disruptions with the operator's reason and affected points.
