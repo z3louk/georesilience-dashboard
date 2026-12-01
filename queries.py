@@ -355,6 +355,61 @@ RETURN source AS Source, round(sum(f) / 1000000.0, 1) AS `GWh/d` ORDER BY `GWh/d
 """
 
 
+# ---- Resilience & risk analytics -------------------------------------------
+
+# Every importer -> source pair (used to compute concentration/vulnerability in Python).
+CONCENTRATION_ROWS = """
+MATCH (a:Country)-[i:FLOWS_TO]->(:InfrastructurePoint)-[o:FLOWS_TO]->(b:Country)
+WHERE i.borderFlowId = o.borderFlowId AND i.isActive
+WITH DISTINCT i.borderFlowId AS bf, a.countryName AS source, b.countryName AS country, i.avgFlowKwhD AS f
+RETURN country, source, round(sum(f) / 1000000.0, 3) AS gwhd
+ORDER BY country, gwhd DESC
+"""
+
+# Points ranked by throughput, with how many country-pairs rely on them (criticality).
+CHOKE_POINTS = """
+MATCH (a:Country)-[i:FLOWS_TO]->(p:InfrastructurePoint)-[o:FLOWS_TO]->(b:Country)
+WHERE i.borderFlowId = o.borderFlowId AND i.isActive
+WITH p, i.borderFlowId AS bf, i.avgFlowKwhD AS f, (a.countryId + '→' + b.countryId) AS pair
+WITH p, collect(DISTINCT {bf: bf, f: f}) AS flows, collect(DISTINCT pair) AS pairs
+RETURN p.pointLabel AS Point, p.countryId AS Country,
+       round(reduce(s = 0.0, x IN flows | s + coalesce(x.f, 0.0)) / 1000000.0, 1) AS `Flow GWh/d`,
+       size(pairs) AS `Country pairs`,
+       count { (:Disruption)-[:AFFECTS]->(p) } AS `Disruptions logged`
+ORDER BY `Flow GWh/d` DESC LIMIT 25
+"""
+
+# Early warning: interconnection/cross-border points whose last-7-day flow dropped vs the window baseline.
+FLOW_ANOMALY = """
+MATCH (f0:FlowObservation) WITH max(f0.gasDay) AS maxDay
+WITH maxDay, maxDay - duration({days: 7}) AS cutoff
+MATCH (p:InfrastructurePoint)<-[:REFERS_TO_POINT]-(:MeasurementPoint)<-[:OBSERVED_FOR]-(f:FlowObservation)
+WHERE f.indicatorId = 'Physical Flow' AND (p.isInterconnection OR p.isCrossBorder)
+WITH p, cutoff,
+     avg(CASE WHEN f.gasDay > cutoff THEN f.value END) AS recentAvg,
+     avg(CASE WHEN f.gasDay <= cutoff THEN f.value END) AS baseAvg
+WHERE baseAvg IS NOT NULL AND recentAvg IS NOT NULL AND baseAvg > 1000000
+WITH p, recentAvg, baseAvg, (recentAvg - baseAvg) / baseAvg AS change
+RETURN p.pointLabel AS Point, p.countryId AS Country,
+       round(baseAvg / 1000000.0, 1) AS `Baseline GWh/d`,
+       round(recentAvg / 1000000.0, 1) AS `Recent GWh/d`,
+       round(100 * change, 0) AS `Change %`
+ORDER BY `Change %` ASC LIMIT 25
+"""
+
+# Live risk board: ongoing disruptions with the operator's reason and affected points.
+RISK_BOARD = """
+MATCH (d:Disruption) WHERE d.isOngoing
+OPTIONAL MATCH (d)-[:DERIVED_FROM]->(u:UrgentMarketMessage)
+OPTIONAL MATCH (d)-[:AFFECTS]->(p:InfrastructurePoint)
+WITH d, u, count(DISTINCT p) AS points
+RETURN d.title AS Title, d.eventCategory AS Category, d.assetType AS Asset,
+       toString(d.startDate) AS Since, points AS Points,
+       u.unavailabilityReason AS Reason
+ORDER BY Since DESC LIMIT 60
+"""
+
+
 def subgraph(mode: str) -> str:
     # Rows to build the impact graph: one per (disruption, affected thing).
     return f"""

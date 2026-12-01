@@ -656,7 +656,10 @@ def render_impact_explorer() -> None:
 
 def render_supply() -> None:
     st.title("Supply & Resilience")
-    tab_exp, tab_imp = st.tabs(["What-if: lose an exporter", "Country import mix"])
+    tab_exp, tab_imp, tab_conc, tab_choke = st.tabs(
+        ["What-if: lose an exporter", "Country import mix",
+         "Concentration & vulnerability", "Critical choke-points"]
+    )
 
     with tab_exp:
         exporters = run(Q.EXPORTERS_LIST)
@@ -701,6 +704,77 @@ def render_supply() -> None:
             else:
                 st.info("No active inbound border flows recorded for this country.")
 
+    with tab_conc:
+        st.caption("How concentrated each importing country's supply is. High top-supplier "
+                   "share or HHI = more vulnerable to losing one source.")
+        rows = run(Q.CONCENTRATION_ROWS)
+        if rows:
+            cdf = df(rows)
+            recs = []
+            for country, g in cdf.groupby("country"):
+                g = g[g["gwhd"] > 0]
+                total = float(g["gwhd"].sum())
+                if total <= 0:
+                    continue
+                shares = g["gwhd"] / total
+                top = g.sort_values("gwhd", ascending=False).iloc[0]
+                top_share = float(shares.max())
+                recs.append({
+                    "Country": country, "Imports GWh/d": round(total, 1),
+                    "# Sources": int(len(g)), "Top supplier": top["source"],
+                    "Top share %": int(round(top_share * 100)),
+                    "HHI": int(round(float((shares ** 2).sum()) * 10000)),
+                    "Risk": ("⚠️ High" if top_share >= 0.6
+                             else "Moderate" if top_share >= 0.4 else "Diversified"),
+                })
+            cc = pd.DataFrame(recs).sort_values("Top share %", ascending=False)
+            st.dataframe(cc, use_container_width=True, hide_index=True)
+            st.markdown("**Single-supplier dependence (top-supplier share %)**")
+            st.bar_chart(cc.set_index("Country")["Top share %"], horizontal=True, height=400)
+            st.caption("HHI: 10000 = a single supplier; <1500 = well diversified. "
+                       "Flows only — demand, storage and domestic production are not counted.")
+        else:
+            st.info("No active border flows to analyse.")
+
+    with tab_choke:
+        st.caption("Points carrying the most gas and serving the most country-pairs — the "
+                   "assets whose loss would hurt most. 'Disruptions logged' shows past fragility.")
+        rows = run(Q.CHOKE_POINTS)
+        if rows:
+            data = df(rows)
+            st.bar_chart(data.set_index("Point")["Flow GWh/d"], horizontal=True, height=450)
+            st.dataframe(data, use_container_width=True, hide_index=True)
+        else:
+            st.info("No border-flow points to rank.")
+
+
+def render_watchlist() -> None:
+    st.title("⚠️ Watchlist — early warning & live risk")
+    st.caption("Screening signals from observed flows and ongoing disruptions, to flag what an "
+               "analyst should check first. Not a security-of-supply forecast — demand, storage "
+               "and domestic production are not in the data.")
+
+    st.subheader("Abnormal flow drops")
+    st.caption("Interconnection / cross-border points whose last-7-day average physical flow fell "
+               "most versus the earlier window — a possible emerging disruption.")
+    anom = run(Q.FLOW_ANOMALY)
+    if anom:
+        st.dataframe(df(anom), use_container_width=True, hide_index=True)
+        st.caption("Most-negative **Change %** = biggest drop. A point that lost most of its flow "
+                   "is worth checking against the ongoing disruptions below.")
+    else:
+        st.info("No significant flow drops detected in the current window.")
+
+    st.divider()
+    st.subheader("Ongoing disruptions — live risk board")
+    rb = run(Q.RISK_BOARD)
+    if rb:
+        st.caption(f"{len(rb)} ongoing disruption(s), most recent first. 'Reason' is the operator's "
+                   "own text from the market message.")
+        st.dataframe(df(rb), use_container_width=True, hide_index=True)
+    else:
+        st.info("No ongoing disruptions.")
+
 
 # --- sidebar + dispatch -----------------------------------------------------
 
@@ -719,12 +793,17 @@ except Neo4jError as exc:
             "NEO4J_PASSWORD=<password>\nNEO4J_DATABASE=neo4j", language="bash")
     st.stop()
 
-view = st.sidebar.radio("View", ["Overview", "Impact Explorer", "Supply & Resilience"])
+view = st.sidebar.radio(
+    "View",
+    ["Overview", "Impact Explorer", "Supply & Resilience", "⚠️ Watchlist"],
+)
 st.sidebar.divider()
 
 if view == "Overview":
     render_overview()
 elif view == "Impact Explorer":
     render_impact_explorer()
-else:
+elif view == "Supply & Resilience":
     render_supply()
+else:
+    render_watchlist()
